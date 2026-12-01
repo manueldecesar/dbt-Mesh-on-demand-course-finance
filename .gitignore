@@ -10,3 +10,5 @@ dbt_packages/
 logs/
 
 .DS_Store
+
+loom/

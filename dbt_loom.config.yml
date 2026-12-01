@@ -1,0 +1,5 @@
+manifests:
+  - name: curso
+    type: file
+    config:
+      path: loom/curso_manifest.json
